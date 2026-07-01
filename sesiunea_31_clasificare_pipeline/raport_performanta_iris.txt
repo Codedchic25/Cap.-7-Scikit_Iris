@@ -1,0 +1,4 @@
+                Model  Acuratețe
+         Pipeline_SVM   0.966667
+Pipeline_RandomForest   0.900000
+         Pipeline_KNN   0.933333
